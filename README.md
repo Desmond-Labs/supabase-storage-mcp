@@ -2,6 +2,10 @@
 
 A secure, production-ready Model Context Protocol (MCP) server for Supabase Storage with advanced security features, batch operations, and comprehensive file management.
 
+<a href="https://glama.ai/mcp/servers/@Desmond-Labs/supabase-storage-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Desmond-Labs/supabase-storage-mcp/badge" alt="Supabase Storage MCP server" />
+</a>
+
 ## Features
 
 ### 🛡️ Enterprise-Grade Security
